@@ -1,0 +1,16 @@
+[
+  "ref_student_similarity",
+  "question_student_similarity",
+  "question_ref_similarity",
+  "keyword_overlap",
+  "exact_concept_coverage",
+  "exact_concept_match_count",
+  "semantic_concept_coverage",
+  "semantic_concept_match_count",
+  "missing_concept_count",
+  "student_length",
+  "reference_length",
+  "length_ratio",
+  "answer_too_short_flag",
+  "empty_answer_flag"
+]
